@@ -1,7 +1,7 @@
-# Do sparse attention weights explain session-based recommendations?
+# Evaluating sparse attention as explanations of discovered patterns in session-based recommendation
 
-Reproducibility code for the paper **"Do sparse attention weights explain session-based
-recommendations? A faithfulness and identifiability study."**
+Reproducibility code for the paper **"Evaluating sparse attention as explanations of discovered
+patterns in session-based recommendation: a faithfulness and identifiability study."**
 
 Sparse attention (sparsemax, α-entmax) is widely used in session-based recommendation (SBR) to produce
 short, human-readable explanations, and a recent model (ST-AHM) averages attention logits across heads

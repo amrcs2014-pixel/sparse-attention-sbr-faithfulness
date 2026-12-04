@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the following paper."
-title: "Do sparse attention weights explain session-based recommendations? A faithfulness and identifiability study"
+title: "Evaluating sparse attention as explanations of discovered patterns in session-based recommendation: a faithfulness and identifiability study"
 authors:
   - family-names: Abdelhaliem
     given-names: Amr H.

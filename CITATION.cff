@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the following paper."
+title: "Do sparse attention weights explain session-based recommendations? A faithfulness and identifiability study"
+authors:
+  - family-names: Abdelhaliem
+    given-names: Amr H.
+    affiliation: "Department of Cyber Security, Faculty of Science and Information Technology, Irbid National University, Irbid, Jordan"
+license: MIT
+repository-code: "https://github.com/amrcs2014-pixel/sparse-attention-sbr-faithfulness"

@@ -2,6 +2,18 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the following paper."
 title: "Evaluating sparse attention as explanations of discovered patterns in session-based recommendation: a faithfulness and identifiability study"
 authors:
+  - family-names: Hammed
+    given-names: Taisir Mohammed
+    affiliation: "Department of Computer Science, Faculty of Science and Information Technology, Irbid National University, Irbid, Jordan"
+  - family-names: Alhashash
+    given-names: Khaled Mohammad
+    affiliation: "Department of Computer Science, Faculty of Information Technology, Applied Science Private University, Amman, Jordan"
+  - family-names: Ali
+    given-names: Arif Abdelwhab
+    affiliation: "Department of Computer Science, Faculty of Science and Information Technology, Irbid National University, Irbid, Jordan"
+  - family-names: Al Tamimi
+    given-names: Nedal
+    affiliation: "Department of Artificial Intelligence and Data Science, Faculty of Science and Information Technology, Irbid National University, Irbid, Jordan"
   - family-names: Abdelhaliem
     given-names: Amr H.
     affiliation: "Department of Cyber Security, Faculty of Science and Information Technology, Irbid National University, Irbid, Jordan"
